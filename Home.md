@@ -1,1 +1,1 @@
-[Wiki](https://github.com/LSTS/dune/wiki)
+[LSTS Wiki](https://github.com/LSTS/dune/wiki)
